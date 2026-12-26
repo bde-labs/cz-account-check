@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cz-account-check"
+version = "0.1.0"
+description = "Check one saved Czech account number with the CERTIS modulo-11 weights."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["czech", "account-number", "certis", "modulo-11", "checksum", "banking"]
+
+[project.scripts]
+cz-account-check = "cz_account_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/cz-account-check"
+Issues = "https://github.com/bde-labs/cz-account-check/issues"
+
+[tool.setuptools]
+packages = ["cz_account_check"]
